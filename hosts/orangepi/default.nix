@@ -66,6 +66,9 @@
       server.PROTOCOL = "http+unix";
       server.ROOT_URL = "https://git.evergreen-pnk.ru/";
       server.DOMAIN = "git.evergreen-pnk.ru";
+      lfs = {
+        MAX_FILE_SIZE = 10737418240;
+      };
     };
   };
   services.nginx = {
@@ -80,6 +83,9 @@
       locations."/" = {
         proxyPass = "http://unix:/run/gitea/gitea.sock";
       };
+      extraConfig = ''
+        client_max_body_size 0;
+      '';
     };
     /* ... other virtual hosts ... */
   };
