@@ -70,13 +70,11 @@
       lfs = {
         MAX_FILE_SIZE = 10737418240;
       };
-      git = {
-        TIMEOUT = {
-          DEFAULT = "600";
-	  CLONE = "2400";
-	  PULL = "1200";
-	  GC = "60";
-	};
+      "git.timeout" = {
+        DEFAULT = 600;
+        CLONE = 2400;
+	PULL = 1200;
+	GC = 60;
       };
       mirror = {
         DEFAULT_INTERVAL = "12h";
@@ -96,6 +94,9 @@
         proxyPass = "http://unix:/run/gitea/gitea.sock";
       };
       extraConfig = ''
+        proxy_read_timeout 1200s;
+        proxy_connect_timeout 1200s;
+        proxy_send_timeout 1200s;
         client_max_body_size 0;
       '';
     };
