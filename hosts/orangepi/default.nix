@@ -66,8 +66,20 @@
       server.PROTOCOL = "http+unix";
       server.ROOT_URL = "https://git.evergreen-pnk.ru/";
       server.DOMAIN = "git.evergreen-pnk.ru";
+      server.HTTP_GIT_TIMEOUT = 1200;
       lfs = {
         MAX_FILE_SIZE = 10737418240;
+      };
+      git = {
+        TIMEOUT = {
+          DEFAULT = 600;
+	  CLONE = 2400;
+	  PULL = 1200;
+	  GC = 60;
+	};
+      };
+      mirror = {
+        DEFAULT_INTERVAL = "12h";
       };
     };
   };
