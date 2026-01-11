@@ -72,10 +72,10 @@
       };
       git = {
         TIMEOUT = {
-          DEFAULT = 600;
-	  CLONE = 2400;
-	  PULL = 1200;
-	  GC = 60;
+          DEFAULT = "600";
+	  CLONE = "2400";
+	  PULL = "1200";
+	  GC = "60";
 	};
       };
       mirror = {
