@@ -71,10 +71,10 @@
         MAX_FILE_SIZE = 10737418240;
       };
       "git.timeout" = {
-        DEFAULT = 600;
-        CLONE = 2400;
+        DEFAULT = 800;
+        CLONE = 5400;
 	PULL = 1200;
-	MIGRATE = 2400;
+	MIGRATE = 6400;
 	GC = 60;
       };
       mirror = {
