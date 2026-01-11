@@ -74,6 +74,7 @@
         DEFAULT = 600;
         CLONE = 2400;
 	PULL = 1200;
+	MIGRATE = 2400;
 	GC = 60;
       };
       mirror = {
