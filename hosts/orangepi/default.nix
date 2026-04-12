@@ -114,6 +114,10 @@
   users.users.nixos.password = "q2w4e6r8";
   environment.systemPackages = with pkgs; [
     vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
+    podman-compose
+    podman
+    fuse-overlayfs
+    runc
     wget
     htop
     btop
